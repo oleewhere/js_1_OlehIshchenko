@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/phone.css">
+    <link rel="stylesheet" href="styles/tablet.css">
+</head>
+<body>
+<main>
+    <h2>Test</h2>
+    <div class="form-row">
+        <div class="input-block">
+            <label for="pairInput">Name/Value Pair</label>
+            <input type="text" id="pairInput" placeholder="Name=Value">
+            <span id="errorMsg"></span>
+        </div>
+        <div class="btn-block">
+            <button id="addBtn" onclick="addPair()">Add</button>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="input-block">
+            <label>Name/Value Pair List</label>
+            <select id="pairList" multiple></select>
+        </div>
+        <div class="btn-block bottom-buttons">
+            <button onclick="sortByOrder()">Sort by Order</button>
+            <button onclick="sortByName()">Sort by Name</button>
+            <button onclick="sortByValue()">Sort by Value</button>
+            <button onclick="deleteSelected()">Delete</button>
+        </div>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

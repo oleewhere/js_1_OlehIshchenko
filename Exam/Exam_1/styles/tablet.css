@@ -1,0 +1,29 @@
+@media screen and (min-width: 481px) and (max-width: 1024px) {
+    main {
+        width: 85%;
+        margin: 30px auto;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .input-block, .btn-block {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .bottom-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
+
+    button {
+        margin-right: 10px;
+    }
+
+    input, select {
+        width: 100%;
+    }
+}
